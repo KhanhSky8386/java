@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+<?import javafx.scene.control.Label?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fitToWidth="true"
+            pannable="true"
+            vbarPolicy="ALWAYS"
+            hbarPolicy="NEVER"
+            style="-fx-background: #0e0e1a;">
+    <content>
+        <VBox alignment="TOP_CENTER" spacing="40"
+              prefWidth="1100"
+              style="-fx-background-color: #0e0e1a;">
+            <padding>
+                <Insets top="20" right="20" bottom="40" left="20"/>
+            </padding>
+
+            <!-- Tiêu đề -->
+            <Label text="GIÁ VÉ / PRICE TABLE"
+                   style="-fx-text-fill: #ffcc00;
+                          -fx-font-size: 36px;
+                          -fx-font-weight: bold;
+                          -fx-font-family: 'Arial Black';"/>
+
+            <!-- Ảnh đầu tiên -->
+            <ImageView fx:id="image1" fitWidth="1000" preserveRatio="true">
+                <image>
+                    <Image url="@giave.png"/>
+                </image>
+            </ImageView>
+
+            <!-- Ảnh thứ hai -->
+            <ImageView fx:id="image2" fitWidth="1000" preserveRatio="true">
+                <image>
+                    <Image url="@giave2.png"/>
+                </image>
+            </ImageView>
+
+            <!-- Đoạn chữ thực sự xuống dòng -->
+            <VBox alignment="TOP_LEFT" spacing="4" style="-fx-font-size: 16px;">
+                <Label text="* Đối với phim có thời lượng từ 150 phút trở lên: phụ thu 10.000 VNĐ / vé"/>
+                <Label text="* Giá vé đối với các đối tượng khán giả ưu tiên (khi trực tiếp sử dụng dịch vụ xem phim tại rạp chiếu phim):"/>
+                <Label text="- Giảm 20% giá vé theo quy định đối với: Trẻ em, người cao tuổi, người có công, người có hoàn cảnh khó khăn."/>
+                <Label text="* Điều kiện:"/>
+                <Label text="- Chỉ áp dụng khi mua vé tại quầy (không áp dụng khi mua online)."/>
+                <Label text="+ Người khuyết tật: xuất trình 'Giấy xác nhận khuyết tật'."/>
+                <Label text="+ * Ưu đãi cho thành viên U22 từ 22 tuổi trở xuống: Đồng giá 55.000đ /vé 2D cho tất cả" />
+                <Label text="+các suất chiếu phim từ Thứ 2 đến Thứ 6 (chỉ áp dụng cho hình thức mua vé trực tiếp tại quầy," />
+
+                <Label text="+ không áp dụng với ghế đôi; Mỗi thẻ được mua 1 vé/ngày và vui lòng" />
+                <Label text="+ xuất trình thẻ U22 hoặc thẻ U22 phi vật lý khi mua vé)."/>
+                <Label text="* Khán giả nghiêm túc thực hiện xem phim đúng độ tuổi theo phân loại phim: P, K, T13, T16, T18, C."/>
+                <Label text="+ (Trường hợp vi phạm sẽ xử phạt theo Quy định tại Nghị định 128/2022/NĐ-CP ngày 30/12/2022)."/>
+                <Label text="* Không bán vé cho trẻ em dưới 13 tuổi đối với các suất chiếu phim kết thúc sau 22h00 và không" />
+                <Label text="+ bán vé cho trẻ em dưới 16 tuổi đối với các suất chiếu phim kết thúc sau 23h00."/>
+                <Label text="ĐỀ NGHỊ QUÝ KHÁN GIẢ LƯU Ý KHI MUA VÉ XEM PHIM (ĐẶC BIỆT KHI MUA VÉ ONLINE). TTCPQG KHÔNG CHẤP NHẬN HOÀN TIỀN" />
+                 <Label text="+ HOẶC ĐỔI VÉ ĐÃ THANH TOÁN THÀNH CÔNG KHI MUA VÉ ONLINE VÀ VÉ MUA SAI QUY ĐỊNH TẠI QUẦY VÉ."/>
+                <Label text="Rất mong Quý khán giả phối hợp thực hiện."/>
+                <Label text="Xin trân trọng cảm ơn!"/>
+
+            </VBox>
+
+
+        </VBox>
+    </content>
+</ScrollPane>
